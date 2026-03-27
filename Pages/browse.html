@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Listings - Campus Cribs</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="browse-page">
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+        <div class="logo">
+        <a href="../index.html">
+            <img src="../assets/campuscribslogo.png" alt="Campus Cribs Logo">
+        </a>
+        </div>
+            <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Browse Listings</h1>
+        <p>Find your perfect ASU home from available off-campus listings.</p>
+
+        <!-- FILTER DROPDOWN -->
+    <div class="filter-container">
+        <select id="filter">
+           <option value="">Select College</option>
+        <option value="wpc">W. P. Carey School of Business</option>
+        <option value="fulton">Ira A. Fulton Schools of Engineering</option>
+        <option value="herberger">Herberger Institute for Design and the Arts</option>
+        <option value="clas">The College of Liberal Arts and Sciences</option>
+        <option value="maryloueducation">Mary Lou Fulton College for Teaching and Learning Innovation</option>
+        <option value="cisa">College of Integrative Sciences and Arts</option>
+        <option value="globalfutures">Rob Walton College of Global Futures</option>
+        <option value="barrett">Barrett, The Honors College</option>
+        </select>
+
+        <button onclick="applyFilter()">Submit</button>
+    </div>
+    </section>
+
+
+<script>
+function applyFilter() {
+    const value = document.getElementById("filter").value;
+    if (!value) {
+        alert("Please select a college");
+        return;
+    }
+    window.location.href = value + ".html";
+}
+</script>
+
+    <!-- LISTING BOXES -->
+
+<section class="listing-boxes">
+    
+<a href="https://www.vertexapts.com/?utm_source=GoogleMyBusiness&utm_medium=organic&utm_campaign=GMB" target="_blank" class="box">
+    
+    <h2>Vertex Apartments</h2>
+
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="vertexBeds">1–4 Beds</span></div>
+        <div class="info-item">💰 <span id="vertexPrice">$999 - $1899</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🎬 <span>Movie Theater</span></div>
+        <div class="info-item">🧗 <span>Rock Climbing</span></div>
+    </div>
+
+</a>
+
+<a href="https://parkplacetempe.com/" target="_blank" class="box">
+    <h2>Park Place</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="parkPlaceBeds">Studio–4 Beds</span></div>
+        <div class="info-item">💰 <span id="parkPlacePrice">$1029 - $2050</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🐕 <span>Dog Park</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🎬 <span>Movie Theater</span></div>
+        <div class="info-item">📚 <span>Study Rooms</span></div>
+        <div class="info-item">🚊 <span>Light Rail</span></div>
+    </div>
+</a>
+
+<a href="https://canvastempe.com/" target="_blank" class="box">
+    <h2>Canvas</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="canvasBeds">1–4 Beds</span></div>
+        <div class="info-item">💰 <span id="canvasPrice">$999 - $1875</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Rooftop Pool</span></div>
+        <div class="info-item">📚 <span>Study Pods</span></div>
+    </div>
+</a>
+
+<a href="https://apollotempe.com/" target="_blank" class="box">
+    <h2>Apollo</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="apolloBeds">1–4 Beds</span></div>
+        <div class="info-item">💰 <span id="apolloPrice">Starting at $949</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Rooftop Pool</span></div>
+        <div class="info-item">🚋 <span>Streetcar</span></div>
+    </div>
+</a>
+
+<a href="https://www.livecarmin.com/" target="_blank" class="box">
+    <h2>Carmin</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="carminBeds">Studio–4 Beds</span></div>
+        <div class="info-item">💰 <span id="carminPrice">$799 - $1549</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🌇 <span>Rooftop Pool</span></div>
+        <div class="info-item">🏓 <span>Pickleball Court</span></div>
+        <div class="info-item">📚 <span>24/7 Study Area</span></div>
+        <div class="info-item">🚋 <span>Streetcar</span></div>
+    </div>
+</a>
+
+<a href="https://vervetempe.com/" target="_blank" class="box">
+    <h2>VERVE Tempe</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="verveBeds">Studio–4 Beds</span></div>
+        <div class="info-item">💰 <span id="vervePrice">Starting at $1166</span></div>
+        <div class="info-item">✨ <span>New Build</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">📚 <span>Study Rooms</span></div>
+        <div class="info-item">🌇 <span>Rooftop Pool</span></div>
+        <div class="info-item">⛳ <span>Golf Simulator</span></div>
+    </div>
+</a>
+
+<a href="https://emersonapartmentstempe.com/" target="_blank" class="box">
+    <h2>Emerson Mill Avenue</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="emersonBeds">Studio–2 Beds</span></div>
+        <div class="info-item">💰 <span id="emersonPrice">Check site</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🔥 <span>Grill Area</span></div>
+    </div>
+</a>
+
+<a href="https://uniontempe.com/" target="_blank" class="box">
+    <h2>Union Tempe</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="unionBeds">Studio–5 Beds</span></div>
+        <div class="info-item">💰 <span id="unionPrice">$1106 - $1656</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🍽️ <span>Restaurants</span></div>
+    </div>
+</a>
+
+<a href="https://atmospheretempe.com/" target="_blank" class="box">
+    <h2>Atmosphere</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="atmosphereBeds">1–4 Beds</span></div>
+        <div class="info-item">💰 <span id="atmospherePrice">$979 - $1725</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🌇 <span>Rooftop Pool</span></div>
+        <div class="info-item">📚 <span>Study Lounge</span></div>
+    </div>
+</a>
+
+<a href="https://nine20tempe.com/" target="_blank" class="box">
+    <h2>Nine20 Tempe</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="nine20Beds">Studio, 1, 2 & 4 Beds</span></div>
+        <div class="info-item">💰 <span id="nine20Price">$999 - $1975</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🥊 <span>Boxing Room</span></div>
+        <div class="info-item">📚 <span>Study Rooms</span></div>
+    </div>
+</a>
+
+<a href="https://olivtempe.com/" target="_blank" class="box">
+    <h2>oLiv Tempe</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="olivBeds">Studio–3 Beds</span></div>
+        <div class="info-item">💰 <span id="olivPrice">Starting at $1699</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🌇 <span>Rooftop Pool</span></div>
+        <div class="info-item">📚 <span>Study Lounge</span></div>
+    </div>
+</a>
+
+<a href="https://districtonapache.com/" target="_blank" class="box">
+    <h2>The District on Apache</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="districtBeds">1–4 Beds</span></div>
+        <div class="info-item">💰 <span id="districtPrice">$949 - $1789</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🧖 <span>Sauna</span></div>
+        <div class="info-item">📚 <span>Study Lounges</span></div>
+        <div class="info-item">🚋 <span>Streetcar</span></div>
+    </div>
+</a>
+
+<a href="https://thelocaltempe.com/" target="_blank" class="box">
+    <h2>The Local Apartments</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="localBeds">1–3 Beds</span></div>
+        <div class="info-item">💰 <span id="localPrice">$1100 - $1800</span></div>
+        <div class="info-item">🛍️ <span>Retail Below (Whole Foods)</span></div>
+        <div class="info-item">🚋 <span>Streetcar</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+    </div>
+</a>
+
+<a href="https://liveuniversityhouse.com/" target="_blank" class="box">
+    <h2>University House</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="uhBeds">Studio–5 Beds</span></div>
+        <div class="info-item">💰 <span id="uhPrice">$1100 - $1900</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🌇 <span>Rooftop Pool</span></div>
+        <div class="info-item">📚 <span>Study Lounge</span></div>
+    </div>
+</a>
+
+<a href="https://www.west6thtempe.com/" target="_blank" class="box">
+    <h2>West 6th</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="west6Beds">Studio–3 Beds</span></div>
+        <div class="info-item">💰 <span id="west6Price">$1400 - $2600</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🌇 <span>High-Rise Views</span></div>
+        <div class="info-item">🏢 <span>Luxury Tower</span></div>
+    </div>
+</a>
+
+<a href="https://www.paseoonuniversity.com/" target="_blank" class="box">
+    <h2>Paseo on University</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="paseoBeds">1–4 Beds</span></div>
+        <div class="info-item">💰 <span id="paseoPrice">$900 - $1600</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🏐 <span>Volleyball Court</span></div>
+        <div class="info-item">📚 <span>Study Area</span></div>
+    </div>
+</a>
+
+<a href="https://livemarshalltempe.com/" target="_blank" class="box">
+    <h2>The Marshall Tempe</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="marshallBeds">Studio–4 Beds</span></div>
+        <div class="info-item">💰 <span id="marshallPrice">$1390 - $2000</span></div>
+        <div class="info-item">✨ <span>New Build</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🌇 <span>Rooftop Pool</span></div>
+        <div class="info-item">🧖 <span>Sauna</span></div>
+        <div class="info-item">🧘 <span>Yoga Room</span></div>
+        <div class="info-item">🚋 <span>Streetcar</span></div>
+    </div>
+</a>
+
+<a href="https://ramblertempe.com/" target="_blank" class="box">
+    <h2>Rambler Tempe</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="ramblerBeds">Studio–5 Beds</span></div>
+        <div class="info-item">💰 <span id="ramblerPrice">Starting at $1100</span></div>
+        <div class="info-item">✨ <span>New Build</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🌇 <span>Rooftop Pool</span></div>
+        <div class="info-item">🎧 <span>Podcast Studio</span></div>
+        <div class="info-item">📚 <span>Study Rooms</span></div>
+        <div class="info-item">🚋 <span>Streetcar</span></div>
+    </div>
+</a>
+
+<a href="https://piedmontapartmentstempe.com/" target="_blank" class="box">
+    <h2>The Piedmont</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="piedmontBeds">Studio–3 Beds</span></div>
+        <div class="info-item">💰 <span id="piedmontPrice">Starting at $1524</span></div>
+        <div class="info-item">🏊 <span>Resort Pool</span></div>
+        <div class="info-item">🧘 <span>Meditation Deck</span></div>
+        <div class="info-item">🍷 <span>Wine Room</span></div>
+        <div class="info-item">🍽️ <span>Novus Place</span></div>
+    </div>
+</a>
+
+<a href="https://www.mark-taylor.com/apartments/az/tempe/nexa/?glid=Cj0KCQjwj47OBhCmARIsAF5wUEHxesk-2O8Nspw8o3hWFCH1XMSq7tDB8i6n7sLP1b0nOV4M7YbHPwYaAuGWEALw_wcB&gad_source=1&gad_campaignid=23348557809&gbraid=0AAAAAqtQUkLysG_qJ0Ywr-it6_1bSsmoF&gclid=Cj0KCQjwj47OBhCmARIsAF5wUEHxesk-2O8Nspw8o3hWFCH1XMSq7tDB8i6n7sLP1b0nOV4M7YbHPwYaAuGWEALw_wcB" target="_blank" class="box">
+    <h2>Nexa Apartments</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="nexaBeds">Studio–3 Beds</span></div>
+        <div class="info-item">💰 <span id="nexaPrice">$1400 - $2200</span></div>
+        <div class="info-item">🚗 <span>Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🌇 <span>Sky Deck</span></div>
+        <div class="info-item">🚊 <span>Light Rail</span></div>
+    </div>
+</a>
+
+<a href="https://hudsononfarmer.com/" target="_blank" class="box">
+    <h2>Hudson on Farmer</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="hudsonBeds">Studio–2 Beds</span></div>
+        <div class="info-item">💰 <span id="hudsonPrice">$1500 - $2200</span></div>
+        <div class="info-item">🚗 <span>Covered Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🧘 <span>Yoga Studio</span></div>
+    </div>
+</a>
+
+<a href="https://livesolasu.com/" target="_blank" class="box">
+    <h2>SoL Apartments</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="solBeds">Studio–4 Beds</span></div>
+        <div class="info-item">💰 <span id="solPrice">Starting at $940</span></div>
+        <div class="info-item">🚗 <span>Garage Parking</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>24-Hour Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🚌 <span>Trolley to ASU</span></div>
+        <div class="info-item">📚 <span>Study Rooms</span></div>
+    </div>
+</a>
+
+<a href="https://www.aurawatermarktempe.com/" target="_blank" class="box">
+    <h2>Aura Watermark</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="auraBeds">1–3 Beds</span></div>
+        <div class="info-item">💰 <span id="auraPrice">Starting at $1600</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Two Pools</span></div>
+        <div class="info-item">🌇 <span>Rooftop Deck</span></div>
+        <div class="info-item">🐕 <span>Dog Park</span></div>
+        <div class="info-item">🔥 <span>Fire Pits</span></div>
+    </div>
+</a>
+
+<a href="https://salt-tempe.com/" target="_blank" class="box">
+    <h2>SALT Apartments</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="saltBeds">Studio–3 Beds</span></div>
+        <div class="info-item">💰 <span id="saltPrice">Starting at $1300</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🏠 <span>Loft Homes</span></div>
+        <div class="info-item">📱 <span>Smart Home </span></div>
+        <div class="info-item">🪟 <span>Floor-to-Ceiling Windows</span></div>
+    </div>
+</a>
+
+<a href="https://www.skywaterapartments.com/" target="_blank" class="box">
+    <h2>Skywater at Tempe Town Lake</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="skywaterBeds">Studio–3 Beds</span></div>
+        <div class="info-item">💰 <span id="skywaterPrice">Starting at $1400</span></div>
+        <div class="info-item">🚗 <span>Parking Garage</span></div>
+        <div class="info-item">🐶 <span>Pets</span></div>
+        <div class="info-item">🏋️ <span>Gym</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🌇 <span>Rooftop Lounge</span></div>
+        <div class="info-item">🔌 <span>EV Charging</span></div>
+    </div>
+</a>
+
+<a href="https://liveatmira.com/" target="_blank" class="box">
+    <h2>Mira Tempe</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="miraBeds">Studio–3 Beds</span></div>
+        <div class="info-item">💰 <span id="miraPrice">Starting at $1649</span></div>
+        <div class="info-item">🏊 <span>Pool Courtyard</span></div>
+        <div class="info-item">🎮 <span>Gaming Area</span></div>
+        <div class="info-item">🏋️ <span>24-Hour Gym</span></div>
+        <div class="info-item">✨ <span>New Build</span></div>
+    </div>
+</a>
+
+<a href="https://verotempe.com/" target="_blank" class="box">
+    <h2>Vero</h2>
+    <div class="listing-info">
+        <div class="info-item">🛏️ <span id="veroBeds">Studio–2 Beds</span></div>
+        <div class="info-item">💰 <span id="veroPrice">Starting at $1442</span></div>
+        <div class="info-item">🏊 <span>Pool</span></div>
+        <div class="info-item">🏋️ <span>Fitness Center</span></div>
+        <div class="info-item">🚲 <span>Bike Storage</span></div>
+        <div class="info-item">✨ <span>New Build</span></div>
+        <div class="info-item">🍽️ <span>Novus Place</span></div>
+    </div>
+</a>
+
+<a href="https://yugo.com/en-us/global/united-states-of-america/tempe-az/yugo-tempe-villas-" target="_blank" class="box">
+  <h2>Villas on Apache (Yugo)</h2>
+  <div class="listing-info">
+    <div class="info-item">🛏 <span>2–3 Beds</span></div>
+    <div class="info-item">💰 <span>Starting at $489</span></div>
+    <div class="info-item">🏋️ <span>Gym</span></div>
+    <div class="info-item">🏊 <span>Pool</span></div>
+    <div class="info-item">🌭 <span>BBQ</span></div>
+    <div class="info-item">🎮 <span>Game Room</span></div>
+    <div class="info-item">📚 <span>Study Room</span></div>
+    <div class="info-item">🚋 <span>Streetcar</span></div>
+  </div>
+</a>
+
+
+
+
+
+
+
+
+
+</section>
+
+</body>
+</html>
